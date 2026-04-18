@@ -19,12 +19,16 @@ class TicketService {
     };
 
     this.repo.save(ticket);
+    this.notificationService.create("email", `Nuevo ticket creado: ${ticket.title}`, ticket.id);
 
     return ticket;
   }
 
   assignTicket(id, user) {
     const ticket = this.repo.update(id, { assignedUser: user });
+    if (ticket) {
+      this.notificationService.create("email", `El ticket ${ticket.id} fue asignado a ${user}`, ticket.id);
+    }
     return ticket;
   }
 

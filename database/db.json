@@ -93,6 +93,46 @@
       "status": "nuevo",
       "priority": "medium",
       "assignedUser": null
+    },
+    {
+      "id": "1d7a0d92-5439-45ea-be4b-44bd95043b8d",
+      "title": "Prueba Final de Correo",
+      "description": "Verificando llegada a correo institucional",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "9cbe7442-44cd-4ed8-82e5-07de8646d3f1",
+      "title": "Prueba Final de Correo",
+      "description": "Verificando llegada a correo institucional",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "47d69935-e26b-443d-8230-248f1d1411b3",
+      "title": "Prueba Final de Correo",
+      "description": "Verificando llegada a correo institucional",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "41391fab-4072-44a6-bf0a-7eaf55eb2ae7",
+      "title": "Prueba Final de Correo",
+      "description": "Nuevo ticket creado: Prueba de correo real",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "38d79ed4-c297-42da-883e-3b7a33534640",
+      "title": "Prueba Final de Correo",
+      "description": "Nuevo ticket creado: Prueba de correo real",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
     }
   ],
   "notifications": [
@@ -193,6 +233,41 @@
       "message": "Nuevo ticket creado: Prueba de Email Automático",
       "status": "pending",
       "ticketId": "96b960cd-2e78-436b-a0d3-2a90d2a0b925"
+    },
+    {
+      "id": "4fd7e5ea-266c-4b1e-868b-b64893fa7d17",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba Final de Correo",
+      "status": "pending",
+      "ticketId": "1d7a0d92-5439-45ea-be4b-44bd95043b8d"
+    },
+    {
+      "id": "83f46abe-0b3f-43bf-adfb-ed6a5af403fe",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba Final de Correo",
+      "status": "pending",
+      "ticketId": "9cbe7442-44cd-4ed8-82e5-07de8646d3f1"
+    },
+    {
+      "id": "0e2fa53c-ba80-48f8-a41f-88ca95d4bec3",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba Final de Correo",
+      "status": "pending",
+      "ticketId": "47d69935-e26b-443d-8230-248f1d1411b3"
+    },
+    {
+      "id": "100961fc-dff8-47aa-9b30-88184daec28e",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba Final de Correo",
+      "status": "pending",
+      "ticketId": "41391fab-4072-44a6-bf0a-7eaf55eb2ae7"
+    },
+    {
+      "id": "04aa8391-b375-45ef-b8af-99e7813c96cb",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba Final de Correo",
+      "status": "pending",
+      "ticketId": "38d79ed4-c297-42da-883e-3b7a33534640"
     }
   ]
 }
