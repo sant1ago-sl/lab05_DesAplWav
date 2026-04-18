@@ -7,6 +7,92 @@
       "status": "nuevo",
       "priority": "medium",
       "assignedUser": "Santiago"
+    },
+    {
+      "id": "253f0aa4-2c29-489c-8e1b-c19df201f64b",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "56f5c59b-a002-4c99-bf3d-77141b4f2914",
+      "title": "Prueba de Email",
+      "description": "Verificando el envío de correo",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "da4a092c-78ea-4041-80b6-98d89ff3224f",
+      "title": "Prueba de Email",
+      "description": "Verificando el envío de correo",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "8d2b3016-db5e-4c2d-b3e3-ca4a8cb513ae",
+      "title": "Prueba de Email",
+      "description": "Verificando el envío de correo",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "4674bce6-0e19-42ae-9d98-08fa69c12cdd",
+      "title": "Prueba de Email",
+      "description": "Verificando el envío de correo",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "5418269d-f0ab-414c-9fce-3e0d58e554d3",
+      "title": "Prueba de Email",
+      "description": "Verificando el envío de correo",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "df39dc7a-d355-44ff-bfa2-840f3a06746c",
+      "title": "Prueba de Email",
+      "description": "Verificando el envío de correo",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "ada3945d-cb90-4eaa-be80-e0783998d038",
+      "title": "Prueba de Email Automático",
+      "description": "Si esto funciona, me llegará un correo.",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "64bf6ca7-14d8-45f6-aa42-ccbe31a6b536",
+      "title": "Prueba de Email Automático",
+      "description": "correo o mensaje de prueba",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "fc74248a-7ad0-4908-bff4-305d8bef825c",
+      "title": "Prueba de Email Automático",
+      "description": "mensaje de error o prueba de correo ",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "96b960cd-2e78-436b-a0d3-2a90d2a0b925",
+      "title": "Prueba de Email Automático",
+      "description": "mensaje de error o prueba de correo ",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
     }
   ],
   "notifications": [
@@ -30,6 +116,83 @@
       "message": "El ticket 2e74eae1-d19a-45cd-8441-a230a266125f cambió a asignado",
       "status": "pending",
       "ticketId": "2e74eae1-d19a-45cd-8441-a230a266125f"
+    },
+    {
+      "id": "dd96652b-de2d-42ea-a58b-adffd2cbe23f",
+      "type": "email",
+      "message": "Nuevo ticket creado: undefined",
+      "status": "pending",
+      "ticketId": "253f0aa4-2c29-489c-8e1b-c19df201f64b"
+    },
+    {
+      "id": "2400ecb6-164c-4e81-90b6-c46894b0ef18",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba de Email",
+      "status": "pending",
+      "ticketId": "56f5c59b-a002-4c99-bf3d-77141b4f2914"
+    },
+    {
+      "id": "97d401cf-4d92-497c-8aae-757bdea2734a",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba de Email",
+      "status": "pending",
+      "ticketId": "da4a092c-78ea-4041-80b6-98d89ff3224f"
+    },
+    {
+      "id": "109afa47-d03f-45b9-b5ff-b7b6b9276a5d",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba de Email",
+      "status": "pending",
+      "ticketId": "8d2b3016-db5e-4c2d-b3e3-ca4a8cb513ae"
+    },
+    {
+      "id": "b0605e38-bef8-4cb3-af5e-fc3024228c83",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba de Email",
+      "status": "pending",
+      "ticketId": "4674bce6-0e19-42ae-9d98-08fa69c12cdd"
+    },
+    {
+      "id": "d37ad0e1-ba5a-483c-a107-b3c7a6e38dae",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba de Email",
+      "status": "pending",
+      "ticketId": "5418269d-f0ab-414c-9fce-3e0d58e554d3"
+    },
+    {
+      "id": "2a0bdba8-d7a5-4c6d-a101-9c688bc34eea",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba de Email",
+      "status": "pending",
+      "ticketId": "df39dc7a-d355-44ff-bfa2-840f3a06746c"
+    },
+    {
+      "id": "8fdebe19-3dba-496f-8d27-f6ac01e7ae08",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba de Email Automático",
+      "status": "pending",
+      "ticketId": "ada3945d-cb90-4eaa-be80-e0783998d038"
+    },
+    {
+      "id": "87432a8a-e5aa-4f80-9139-c55ecaea3a97",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba de Email Automático",
+      "status": "pending",
+      "ticketId": "64bf6ca7-14d8-45f6-aa42-ccbe31a6b536"
+    },
+    {
+      "id": "5c193eb9-94e8-4699-9a80-909e730548dd",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba de Email Automático",
+      "status": "pending",
+      "ticketId": "fc74248a-7ad0-4908-bff4-305d8bef825c"
+    },
+    {
+      "id": "35df025f-531f-4807-8c04-87323e5ddd1b",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba de Email Automático",
+      "status": "pending",
+      "ticketId": "96b960cd-2e78-436b-a0d3-2a90d2a0b925"
     }
   ]
 }
