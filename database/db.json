@@ -1,0 +1,35 @@
+{
+  "tickets": [
+    {
+      "id": "8b2f6ef4-d47a-43e4-8581-a39994fde6a5",
+      "title": "Problema 1",
+      "description": "Error en el sistema",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": "Santiago"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "85e88a0d-1e5e-4747-bfa6-931e7509a7b6",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema 1",
+      "status": "pending",
+      "ticketId": "2e74eae1-d19a-45cd-8441-a230a266125f"
+    },
+    {
+      "id": "c46e9849-ca2a-4b25-b7b9-95283b837f2d",
+      "type": "email",
+      "message": "El ticket 2e74eae1-d19a-45cd-8441-a230a266125f fue asignado a santiago",
+      "status": "pending",
+      "ticketId": "2e74eae1-d19a-45cd-8441-a230a266125f"
+    },
+    {
+      "id": "99d23afd-349d-4931-a56d-2ad1fb7ae3b4",
+      "type": "push",
+      "message": "El ticket 2e74eae1-d19a-45cd-8441-a230a266125f cambió a asignado",
+      "status": "pending",
+      "ticketId": "2e74eae1-d19a-45cd-8441-a230a266125f"
+    }
+  ]
+}
